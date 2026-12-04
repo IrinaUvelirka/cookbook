@@ -11,6 +11,7 @@
 
 ### Вторые блюда
 
+- [Паста с томатами и базиликом](recipes/pasta.md)
 - [Карбонара](recipes/carbonara.md)
 - [Оливье](recipes/olivier.md)
 
