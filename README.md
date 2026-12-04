@@ -7,6 +7,8 @@
 
 ### Супы
 
+- [Борщ](recipes/borsch.md)
+
 ### Вторые блюда
 
 - [Карбонара](recipes/carbonara.md)
@@ -20,6 +22,7 @@
 ## Авторы
 
 - Малинина Ирина (@IrinaUvelirka)
+- Бородина Екатерина (@EkaterinaBorodina08)
 - Головунина Анна (@annagolovunina00-sketch)
 
 ## О книге
