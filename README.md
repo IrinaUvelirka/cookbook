@@ -9,6 +9,12 @@
 
 ### Вторые блюда
 
+- [Карбонара](recipes/carbonara.md)
+
 ### Десерты
 
+- [Чизкейк](recipes/cheesecake.md)
+
 ## Авторы
+
+- Малинина Ирина (@IrinaUvelirka)
