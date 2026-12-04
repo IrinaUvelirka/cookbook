@@ -10,14 +10,17 @@
 ### Вторые блюда
 
 - [Карбонара](recipes/carbonara.md)
+- [Оливье](recipes/olivier.md)
 
 ### Десерты
 
 - [Чизкейк](recipes/cheesecake.md)
+- [Шарлотка с яблоками](recipes/charlotte.md)
 
 ## Авторы
 
 - Малинина Ирина (@IrinaUvelirka)
+- Головунина Анна (@annagolovunina00-sketch)
 
 ## О книге
 
